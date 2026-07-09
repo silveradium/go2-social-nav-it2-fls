@@ -1,0 +1,25 @@
+-- Install configuration: ""
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/lib/go2_bench/bench_runner.py
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/lib/go2_bench/people_to_cloud.py
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/lib/go2_bench/compare.py
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/launch
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/launch/benchmark.launch.py
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/config
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/config/metrics.yaml
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/config/nav2_dwa.yaml
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/config/nav2_teb.yaml
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/ament_index/resource_index/package_run_dependencies/go2_bench
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/ament_index/resource_index/parent_prefix_path/go2_bench
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/environment/ament_prefix_path.sh
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/environment/path.sh
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/environment/path.dsv
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/local_setup.bash
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/local_setup.sh
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/local_setup.zsh
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/local_setup.dsv
+-- Installing: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.dsv
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/ament_index/resource_index/packages/go2_bench
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/cmake/go2_benchConfig.cmake
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/cmake/go2_benchConfig-version.cmake
+-- Up-to-date: /home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.xml

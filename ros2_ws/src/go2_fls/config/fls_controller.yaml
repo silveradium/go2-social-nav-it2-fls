@@ -1,0 +1,25 @@
+fls_controller:
+  ros__parameters:
+    # Goal position in the map frame.
+    goal_x: 4.0
+    goal_y: 10.0
+    goal_tolerance: 0.5       # metres — robot stops within this radius of the goal
+
+    # Control loop.
+    control_rate: 20.0        # Hz
+
+    # Speed limits — applied as a hard clamp on the final /cmd_vel output.
+    max_linear_speed: 1.0     # m/s  (matches DWA/TEB baselines for fair comparison)
+    max_angular_speed: 1.0    # rad/s
+
+    # Safety floor: if any human is closer than this, translation is zeroed
+    # regardless of what the FLS outputs. Independent of the fuzzy rules.
+    stop_distance: 0.5        # metres (surface-to-surface, approx)
+
+    # Humans farther than this are ignored entirely (not fed to the FLS).
+    human_influence_range: 5.0  # metres  (= top of the dist_human universe)
+
+    # Goal-heading P-gain: blended into the FLS angular output to keep the
+    # robot pointing toward the goal when no human is present.
+    # Increase to turn faster toward the goal; decrease if it oversteers.
+    k_heading: 1.2

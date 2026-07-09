@@ -1,0 +1,394 @@
+[0.119s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.119s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7a177bec12d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7a177c042500>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7a177c042500>>, mixin_verb=('build',))
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.271s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.271s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/dev/ros2_ws'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extension 'ignore'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extensions ['colcon_meta']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extension 'colcon_meta'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_bench) by extension 'ros'
+[0.289s] DEBUG:colcon.colcon_core.package_identification:Package 'src/go2_bench' with type 'ros.ament_cmake' and name 'go2_bench'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extensions ['ignore', 'ignore_ament_install']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extension 'ignore_ament_install'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extensions ['colcon_pkg']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extension 'colcon_pkg'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extensions ['colcon_meta']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extension 'colcon_meta'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extensions ['ros']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_brain) by extension 'ros'
+[0.291s] DEBUG:colcon.colcon_core.package_identification:Package 'src/go2_brain' with type 'ros.ament_cmake' and name 'go2_brain'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extension 'ignore_ament_install'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extensions ['colcon_pkg']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extension 'colcon_pkg'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extensions ['colcon_meta']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extension 'colcon_meta'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extensions ['ros']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_description) by extension 'ros'
+[0.292s] DEBUG:colcon.colcon_core.package_identification:Package 'src/go2_description' with type 'ros.ament_cmake' and name 'go2_description'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extension 'ignore_ament_install'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extensions ['colcon_pkg']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extension 'colcon_pkg'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extensions ['colcon_meta']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extension 'colcon_meta'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extensions ['ros']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_fls) by extension 'ros'
+[0.293s] DEBUG:colcon.colcon_core.package_identification:Package 'src/go2_fls' with type 'ros.ament_cmake' and name 'go2_fls'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extensions ['ignore', 'ignore_ament_install']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extension 'colcon_meta'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extensions ['ros']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/go2_hunav) by extension 'ros'
+[0.294s] DEBUG:colcon.colcon_core.package_identification:Package 'src/go2_hunav' with type 'ros.ament_cmake' and name 'go2_hunav'
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_target' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.319s] DEBUG:colcon.colcon_core.verb:Building package 'go2_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dev/ros2_ws/build/go2_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dev/ros2_ws/install/go2_description', 'merge_install': False, 'path': '/home/dev/ros2_ws/src/go2_description', 'symlink_install': False, 'test_result_base': None}
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_target' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_clean_cache' from command line to 'False'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_clean_first' from command line to 'False'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'cmake_force_configure' from command line to 'False'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'ament_cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'catkin_cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'go2_hunav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.319s] DEBUG:colcon.colcon_core.verb:Building package 'go2_hunav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dev/ros2_ws/build/go2_hunav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dev/ros2_ws/install/go2_hunav', 'merge_install': False, 'path': '/home/dev/ros2_ws/src/go2_hunav', 'symlink_install': False, 'test_result_base': None}
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_target' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_clean_cache' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_clean_first' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'cmake_force_configure' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'ament_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'catkin_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_brain' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.320s] DEBUG:colcon.colcon_core.verb:Building package 'go2_brain' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dev/ros2_ws/build/go2_brain', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dev/ros2_ws/install/go2_brain', 'merge_install': False, 'path': '/home/dev/ros2_ws/src/go2_brain', 'symlink_install': False, 'test_result_base': None}
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_target' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_clean_cache' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_clean_first' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'cmake_force_configure' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'ament_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'catkin_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'go2_fls' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.320s] DEBUG:colcon.colcon_core.verb:Building package 'go2_fls' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dev/ros2_ws/build/go2_fls', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dev/ros2_ws/install/go2_fls', 'merge_install': False, 'path': '/home/dev/ros2_ws/src/go2_fls', 'symlink_install': False, 'test_result_base': None}
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_args' from command line to 'None'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_target' from command line to 'None'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_clean_cache' from command line to 'False'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_clean_first' from command line to 'False'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'cmake_force_configure' from command line to 'False'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'ament_cmake_args' from command line to 'None'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'catkin_cmake_args' from command line to 'None'
+[0.321s] Level 5:colcon.colcon_core.verb:set package 'go2_bench' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.321s] DEBUG:colcon.colcon_core.verb:Building package 'go2_bench' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dev/ros2_ws/build/go2_bench', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dev/ros2_ws/install/go2_bench', 'merge_install': False, 'path': '/home/dev/ros2_ws/src/go2_bench', 'symlink_install': False, 'test_result_base': None}
+[0.321s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.322s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dev/ros2_ws/src/go2_description' with build type 'ament_cmake'
+[0.323s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dev/ros2_ws/src/go2_description'
+[0.326s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.326s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.326s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_description -- -j12 -l12
+[0.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_description -- -j12 -l12
+[0.447s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_description
+[0.454s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_description)
+[0.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_description
+[0.466s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description' for CMake module files
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description' for CMake config files
+[0.469s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_description', 'cmake_prefix_path')
+[0.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.ps1'
+[0.471s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.dsv'
+[0.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.sh'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/bin'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/lib/pkgconfig/go2_description.pc'
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/lib/python3.10/site-packages'
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/bin'
+[0.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.ps1'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.dsv'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.sh'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.bash'
+[0.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.zsh'
+[0.484s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_description/share/colcon-core/packages/go2_description)
+[0.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_description)
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description' for CMake module files
+[0.486s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description' for CMake config files
+[0.486s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_description', 'cmake_prefix_path')
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.ps1'
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.dsv'
+[0.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_description/share/go2_description/hook/cmake_prefix_path.sh'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/bin'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/lib/pkgconfig/go2_description.pc'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/lib/python3.10/site-packages'
+[0.490s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_description/bin'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.ps1'
+[0.491s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.dsv'
+[0.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.sh'
+[0.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.bash'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_description/share/go2_description/package.zsh'
+[0.493s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_description/share/colcon-core/packages/go2_description)
+[0.494s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dev/ros2_ws/src/go2_hunav' with build type 'ament_cmake'
+[0.494s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dev/ros2_ws/src/go2_hunav'
+[0.494s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.494s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_hunav': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_hunav -- -j12 -l12
+[0.585s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_hunav' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_hunav -- -j12 -l12
+[0.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_hunav': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_hunav
+[0.605s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_hunav)
+[0.606s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav' for CMake module files
+[0.607s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_hunav' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_hunav
+[0.608s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav' for CMake config files
+[0.608s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_hunav', 'cmake_prefix_path')
+[0.609s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.ps1'
+[0.610s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.dsv'
+[0.610s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.sh'
+[0.611s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib'
+[0.612s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/bin'
+[0.612s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib/pkgconfig/go2_hunav.pc'
+[0.612s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib/python3.10/site-packages'
+[0.613s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/bin'
+[0.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.ps1'
+[0.614s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.dsv'
+[0.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.sh'
+[0.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.bash'
+[0.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.zsh'
+[0.616s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_hunav/share/colcon-core/packages/go2_hunav)
+[0.616s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_hunav)
+[0.617s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav' for CMake module files
+[0.617s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav' for CMake config files
+[0.617s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_hunav', 'cmake_prefix_path')
+[0.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.ps1'
+[0.618s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.dsv'
+[0.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/hook/cmake_prefix_path.sh'
+[0.619s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib'
+[0.619s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/bin'
+[0.619s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib/pkgconfig/go2_hunav.pc'
+[0.620s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/lib/python3.10/site-packages'
+[0.620s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_hunav/bin'
+[0.621s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.ps1'
+[0.621s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.dsv'
+[0.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.sh'
+[0.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.bash'
+[0.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_hunav/share/go2_hunav/package.zsh'
+[0.624s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_hunav/share/colcon-core/packages/go2_hunav)
+[0.624s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dev/ros2_ws/src/go2_brain' with build type 'ament_cmake'
+[0.625s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dev/ros2_ws/src/go2_brain'
+[0.625s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.625s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.633s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dev/ros2_ws/src/go2_fls' with build type 'ament_cmake'
+[0.633s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dev/ros2_ws/src/go2_fls'
+[0.633s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.633s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_brain': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_brain -- -j12 -l12
+[0.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_fls': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake /home/dev/ros2_ws/src/go2_fls -DCMAKE_INSTALL_PREFIX=/home/dev/ros2_ws/install/go2_fls
+[0.705s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_brain' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_brain -- -j12 -l12
+[0.708s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_brain': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_brain
+[0.727s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_brain)
+[0.728s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain' for CMake module files
+[0.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_brain' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_brain
+[0.730s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain' for CMake config files
+[0.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_brain', 'cmake_prefix_path')
+[0.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.ps1'
+[0.732s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.dsv'
+[0.733s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.sh'
+[0.734s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib'
+[0.734s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/bin'
+[0.734s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib/pkgconfig/go2_brain.pc'
+[0.735s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib/python3.10/site-packages'
+[0.735s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/bin'
+[0.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.ps1'
+[0.737s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.dsv'
+[0.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.sh'
+[0.740s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.bash'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.zsh'
+[0.741s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_brain/share/colcon-core/packages/go2_brain)
+[0.743s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_brain)
+[0.743s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain' for CMake module files
+[0.745s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain' for CMake config files
+[0.745s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_brain', 'cmake_prefix_path')
+[0.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.ps1'
+[0.747s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.dsv'
+[0.748s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/hook/cmake_prefix_path.sh'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/bin'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib/pkgconfig/go2_brain.pc'
+[0.751s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/lib/python3.10/site-packages'
+[0.752s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_brain/bin'
+[0.753s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.ps1'
+[0.755s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.dsv'
+[0.756s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.sh'
+[0.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.bash'
+[0.759s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_brain/share/go2_brain/package.zsh'
+[0.760s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_brain/share/colcon-core/packages/go2_brain)
+[0.761s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dev/ros2_ws/src/go2_bench' with build type 'ament_cmake'
+[0.761s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dev/ros2_ws/src/go2_bench'
+[0.762s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.762s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.791s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_bench': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_bench -- -j12 -l12
+[0.867s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_bench' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_bench -- -j12 -l12
+[0.870s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_bench': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_bench
+[0.884s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_bench)
+[0.884s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench' for CMake module files
+[0.886s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench' for CMake config files
+[0.887s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_bench' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_brain:/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_bench
+[0.887s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_bench', 'cmake_prefix_path')
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.ps1'
+[0.889s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.dsv'
+[0.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.sh'
+[0.890s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib'
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/bin'
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib/pkgconfig/go2_bench.pc'
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib/python3.10/site-packages'
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/bin'
+[0.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.ps1'
+[0.894s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.dsv'
+[0.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.sh'
+[0.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.bash'
+[0.896s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.zsh'
+[0.897s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_bench/share/colcon-core/packages/go2_bench)
+[0.897s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_bench)
+[0.897s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench' for CMake module files
+[0.898s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench' for CMake config files
+[0.898s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_bench', 'cmake_prefix_path')
+[0.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.ps1'
+[0.899s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.dsv'
+[0.899s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/hook/cmake_prefix_path.sh'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/bin'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib/pkgconfig/go2_bench.pc'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/lib/python3.10/site-packages'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_bench/bin'
+[0.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.ps1'
+[0.901s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.dsv'
+[0.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.sh'
+[0.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.bash'
+[0.903s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_bench/share/go2_bench/package.zsh'
+[0.903s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_bench/share/colcon-core/packages/go2_bench)
+[0.988s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_fls' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake /home/dev/ros2_ws/src/go2_fls -DCMAKE_INSTALL_PREFIX=/home/dev/ros2_ws/install/go2_fls
+[0.989s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_fls': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_fls -- -j12 -l12
+[1.067s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_fls' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --build /home/dev/ros2_ws/build/go2_fls -- -j12 -l12
+[1.071s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dev/ros2_ws/build/go2_fls': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_fls
+[1.110s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_fls)
+[1.110s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls' for CMake module files
+[1.111s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dev/ros2_ws/build/go2_fls' returned '0': CMAKE_PREFIX_PATH=/home/dev/ros2_ws/install/go2_hunav:/home/dev/ros2_ws/install/go2_description:/home/dev/ros2_ws/install/go2_fls:/home/dev/ros2_ws/install/go2_bench:/home/dev/ros2_ws/install/go2_brain:/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_msgs:/opt/hunav_ws/install/hunav_evaluator:/opt/ros/humble /usr/bin/cmake --install /home/dev/ros2_ws/build/go2_fls
+[1.111s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls' for CMake config files
+[1.111s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_fls', 'cmake_prefix_path')
+[1.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.ps1'
+[1.112s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.dsv'
+[1.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.sh'
+[1.113s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib'
+[1.113s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/bin'
+[1.113s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib/pkgconfig/go2_fls.pc'
+[1.114s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib/python3.10/site-packages'
+[1.114s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/bin'
+[1.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.ps1'
+[1.115s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.dsv'
+[1.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.sh'
+[1.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.bash'
+[1.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.zsh'
+[1.116s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_fls/share/colcon-core/packages/go2_fls)
+[1.117s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(go2_fls)
+[1.117s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls' for CMake module files
+[1.118s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls' for CMake config files
+[1.118s] Level 1:colcon.colcon_core.shell:create_environment_hook('go2_fls', 'cmake_prefix_path')
+[1.118s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.ps1'
+[1.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.dsv'
+[1.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/hook/cmake_prefix_path.sh'
+[1.125s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib'
+[1.125s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/bin'
+[1.125s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib/pkgconfig/go2_fls.pc'
+[1.126s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/lib/python3.10/site-packages'
+[1.126s] Level 1:colcon.colcon_core.environment:checking '/home/dev/ros2_ws/install/go2_fls/bin'
+[1.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.ps1'
+[1.127s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.dsv'
+[1.128s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.sh'
+[1.128s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.bash'
+[1.128s] INFO:colcon.colcon_core.shell:Creating package script '/home/dev/ros2_ws/install/go2_fls/share/go2_fls/package.zsh'
+[1.129s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dev/ros2_ws/install/go2_fls/share/colcon-core/packages/go2_fls)
+[1.129s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.129s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.129s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.129s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.141s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.141s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.141s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.141s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.147s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[1.147s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.148s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dev/ros2_ws/install/local_setup.ps1'
+[1.151s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dev/ros2_ws/install/_local_setup_util_ps1.py'
+[1.154s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dev/ros2_ws/install/setup.ps1'
+[1.158s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dev/ros2_ws/install/local_setup.sh'
+[1.159s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dev/ros2_ws/install/_local_setup_util_sh.py'
+[1.161s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dev/ros2_ws/install/setup.sh'
+[1.165s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dev/ros2_ws/install/local_setup.bash'
+[1.166s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dev/ros2_ws/install/setup.bash'
+[1.170s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dev/ros2_ws/install/local_setup.zsh'
+[1.172s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dev/ros2_ws/install/setup.zsh'

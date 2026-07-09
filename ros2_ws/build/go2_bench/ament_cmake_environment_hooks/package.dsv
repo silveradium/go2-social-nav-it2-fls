@@ -1,0 +1,4 @@
+source;share/go2_bench/local_setup.bash
+source;share/go2_bench/local_setup.dsv
+source;share/go2_bench/local_setup.sh
+source;share/go2_bench/local_setup.zsh

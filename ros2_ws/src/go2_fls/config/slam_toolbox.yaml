@@ -1,0 +1,41 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+
+    # Frames — must match the robot URDF and odom publisher.
+    odom_frame:  odom
+    map_frame:   map
+    base_frame:  base          # go2_description root link
+    scan_topic:  /scan
+
+    mode: mapping
+
+    # Scan matching / solver
+    solver_plugin:          solver_plugins::CeresSolver
+    ceres_linear_solver:    SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner:   SCHUR_JACOBI
+    ceres_trust_strategy:   LEVENBERG_MARQUARDT
+    # HuberLoss is more robust to outlier points (stray ground hits, dynamic
+    # objects) than None, which gives every residual equal weight.
+    ceres_loss_function:    HuberLoss
+
+    debug_logging:            false
+    # Process every scan for better pose tracking during turns.
+    throttle_scans:           1
+    transform_publish_period: 0.02   # s — how often to broadcast map->odom TF
+    map_update_interval:      2.0    # s — regenerate OGM more often while mapping
+    resolution:               0.05   # m/cell
+    max_laser_range:          12.0   # m — stay within reliable VLP-16 range
+    # Process scans more frequently so turns don't accumulate drift between updates.
+    minimum_time_interval:    0.2    # s — was 0.5
+    transform_timeout:        0.2
+    tf_buffer_duration:       30.0
+    stack_size_to_use:        40000000
+
+    # Scan-matcher search window — wider window helps recover after fast turns.
+    do_loop_closing:          true
+    loop_search_maximum_distance: 3.0
+
+    # Keep interactive mode on so you can serialise/save via the lifecycle
+    # service or the slam_toolbox RViz panel if you add it.
+    enable_interactive_mode: true
