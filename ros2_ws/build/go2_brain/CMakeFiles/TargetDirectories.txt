@@ -1,9 +1,0 @@
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/uninstall.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/go2_brain_uninstall.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/test.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/edit_cache.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/rebuild_cache.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/list_install_components.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/install.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/install/local.dir
-/home/dev/ros2_ws/build/go2_brain/CMakeFiles/install/strip.dir

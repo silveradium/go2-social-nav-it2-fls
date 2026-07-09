@@ -1,1 +1,0 @@
-/home/dev/ros2_ws/src/go2_fls/scripts/fls_controller.py

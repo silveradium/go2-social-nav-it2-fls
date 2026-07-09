@@ -1,1 +1,0 @@
-/opt/teb_ws/install/teb_local_planner:/opt/teb_ws/install/teb_msgs:/opt/teb_ws/install/costmap_converter:/opt/teb_ws/install/costmap_converter_msgs:/opt/hunav_ws/install/hunav_agent_manager:/opt/hunav_ws/install/people_msgs:/opt/hunav_ws/install/hunav_gazebo_wrapper:/opt/hunav_ws/install/hunav_evaluator:/opt/hunav_ws/install/hunav_msgs:/opt/ros/humble

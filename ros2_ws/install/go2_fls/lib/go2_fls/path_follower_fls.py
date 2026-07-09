@@ -1,1 +1,0 @@
-/home/dev/ros2_ws/src/go2_fls/scripts/path_follower_fls.py

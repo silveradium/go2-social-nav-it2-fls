@@ -1,1 +1,0 @@
-/home/dev/ros2_ws/src/go2_fls/launch/cafe_fls_path.launch.py

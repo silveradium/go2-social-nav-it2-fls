@@ -1,1 +1,0 @@
-/home/dev/ros2_ws/src/go2_hunav/launch/cafe_isolated.launch.py

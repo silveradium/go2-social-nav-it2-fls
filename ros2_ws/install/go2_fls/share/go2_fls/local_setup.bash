@@ -1,1 +1,0 @@
-/home/dev/ros2_ws/build/go2_fls/ament_cmake_environment_hooks/local_setup.bash
